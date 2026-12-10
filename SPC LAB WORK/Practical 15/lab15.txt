@@ -1,0 +1,20 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 15 — PRACTICAL DETAILS
+
+Aim
+Write the following programs using switch case statement:
+(i)To check that an input alphabet is vowel or consonant
+(ii)To check whether a number is positive, negative or zero
+
+Concepts Covered
+Intentional case label grouping (fall-through) in a switch statement to match both uppercase and lowercase vowels (a, e, i, o, u, A, E, I, O, U).
+Leading space in scanf(" %c", &ch) to flush leftover newline characters from the input buffer, plus sign-normalization (1, -1, 0) to drive a numeric switch.
+
+Learning Outcomes
+Learned how to group multiple matching conditions cleanly using switch-case fall-through and how to handle whitespace buffering during character input.
+Understood how relational outcomes can be mapped to discrete integer states for switch-case evaluation.

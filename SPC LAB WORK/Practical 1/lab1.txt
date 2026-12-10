@@ -1,0 +1,19 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash, CSE, Chitkara University, Punjab
+
+LAB No. 1 — PRACTICAL DETAILS
+
+Aim
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
+
+Concepts Covered
+Installation and configuration of the Code::Blocks IDE integrated with the MinGW (Minimalist GNU for Windows) toolchain and GNU GCC compiler.
+Basic structure of a C source file, including the #include <stdio.h> preprocessor directive for standard input/output header linkage.
+Execution entry point via the int main() function, console output using printf(), and returning exit status 0 to the operating system.
+
+Learning Outcomes
+Gained practical proficiency in setting up a local C development environment and configuring the default GNU GCC compiler in an IDE.
+Understood the complete build lifecycle of a C program—from writing source code (.c) to compiling it into an executable and verifying console output.

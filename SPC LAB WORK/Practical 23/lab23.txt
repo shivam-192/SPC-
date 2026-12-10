@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 23 — PRACTICAL DETAILS
+
+Aim
+Practice while an array of integers is given, find all duplicates in the array.
+
+Concepts Covered
+One-dimensional integer array (int a[100]) with dynamic user-defined element count n.
+Nested pair-comparison loops (j = i + 1 to n - 1), boolean tracking flag (found), and break to avoid redundant duplicate alerts per element.
+
+Learning Outcomes
+Learned nested array-traversal algorithms to detect repeated elements within an unsorted 1D array.
+Understood how to use sentinel/flag variables (found == 0) to handle fallback output when no matches exist.

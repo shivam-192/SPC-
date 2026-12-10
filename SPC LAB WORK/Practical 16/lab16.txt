@@ -1,0 +1,32 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 16 — PRACTICAL DETAILS
+
+Aim
+Write a program to print the following
+patterns:
+a)
+*
+* *
+* * *
+* * * *
+* * * * *
+* * * * * *
+b)
+*
+* *
+* * *
+* * * *
+* * * * *
+
+Concepts Covered
+Nested for loops where the outer loop (i) governs the row count and the inner loop (j <= i) governs the number of asterisks printed per row.
+Row-wise line breaks using printf("\n") after each inner loop completion.
+
+Learning Outcomes
+Understood the execution mechanics of nested loops and how inner loop bounds depend dynamically on outer loop variables.
+Developed foundational pattern-printing logic used to visualize two-dimensional coordinate grids in console output.

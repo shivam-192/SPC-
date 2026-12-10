@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 30 — PRACTICAL DETAILS
+
+Aim
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+Concepts Covered
+Standard string manipulation functions from <string.h>: strlen() (length), strcat() (concatenation), strcpy() (copying), strcmp() (lexicographical comparison), and strrev() (in-place reversal).
+Interactive CLI menu loop built with a do-while construct and switch-case dispatcher using a temporary buffer (temp[100]) to preserve original strings.
+
+Learning Outcomes
+Learned how to use core <string.h> library functions and understood why non-destructive operations require copying strings into a temporary buffer first.
+Gained experience building persistent menu-driven console applications using do-while and switch-case.

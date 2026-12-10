@@ -1,0 +1,19 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash, CSE , Chitkara University, Punjab
+
+LAB No. 2 — PRACTICAL DETAILS
+
+Aim
+Write a simple C program to print "Hello, C!" on the screen. Include comments, LAB with main() function and basic syntax. Compile and run the program.
+
+Concepts Covered
+Code documentation techniques using single-line (//) and multi-line (/* ... */) comments that are ignored by the compiler during translation.
+Fundamental C syntax rules, statement termination with semicolons (;), block delimiting with curly braces ({}), and newline formatting via the \n escape sequence.
+Role of main() as the mandatory starting function and return 0; as a signal of error-free program termination.
+
+Learning Outcomes
+Learned how to write readable, self-documented C programs using structured single-line and block comments.
+Developed a clear understanding of how the C compiler parses statements, whitespace, and program exit codes.

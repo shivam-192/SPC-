@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 26 — PRACTICAL DETAILS
+
+Aim
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concepts Covered
+User-defined heterogeneous data type (struct Student) grouping int rollno, char name[50], int age, and float marks.
+Array of structures (struct Student s[5]) combined with the member-access dot operator (.) inside input and display loops.
+
+Learning Outcomes
+Learned how struct encapsulates related attributes of mixed data types into a single composite record.
+Gained proficiency in managing multi-record collections using an array of structures.

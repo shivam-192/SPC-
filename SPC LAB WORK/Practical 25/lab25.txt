@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash, CSE, Chitkara University, Punjab
+
+LAB No. 25 — PRACTICAL DETAILS
+
+Aim
+Use array concept to find transpose of a Matrix.
+
+Concepts Covered
+Two-dimensional arrays (a[10][10] and transpose[10][10]) supporting rectangular dimensions (r rows by c columns).
+Coordinate index swapping (transpose[j][i] = a[i][j]) and printing with inverted loop bounds (i < c and j < r).
+
+Learning Outcomes
+Learned how to transform rows into columns by swapping 2D array indices.
+Understood how matrix dimensions invert from to during transposition of non-square matrices.

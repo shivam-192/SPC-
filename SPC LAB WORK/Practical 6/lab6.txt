@@ -1,0 +1,19 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash, CSE, Chitkara University, Punjab
+
+LAB No. 6 — PRACTICAL DETAILS
+
+Aim
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Concepts Covered
+Core data types (int, float, double, char) combined with storage/range type modifiers (short int, long int, unsigned int).
+Compile-time memory inspection using the unary sizeof() operator with the %zu (size_t) format specifier.
+Performing basic binary arithmetic operations (+, -, *, /) across integer and modifier types.
+
+Learning Outcomes
+Learned how type modifiers alter the memory footprint and numeric range of standard C data types on a given system architecture.
+Developed the ability to verify exact byte allocations using sizeof() and apply appropriate format specifiers (%hd, %ld, %u, %lf

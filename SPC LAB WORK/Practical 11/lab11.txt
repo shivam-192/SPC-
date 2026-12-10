@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 11 — PRACTICAL DETAILS
+
+Aim
+Create a program using while loop to print the sum of first n natural numbers.
+
+Concepts Covered
+Entry-controlled while loop structure with explicit counter initialization (i = 1), termination condition (i <= n), and counter update (i++).
+Accumulator design pattern (sum = sum + i) to compute a cumulative total dynamically based on user input.
+
+Learning Outcomes
+Mastered iterative summation logic using an entry-controlled while loop and accumulator variable.
+Learned how loop termination conditions prevent infinite loops when processing user-defined ranges.

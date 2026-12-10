@@ -1,0 +1,19 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 28 — PRACTICAL DETAILS
+
+Aim
+Create a program to add two complex numbers using the concept of
+structures in C.
+
+Concepts Covered
+User-defined structure (struct Complex) with floating-point members (float real, float imaginary).
+Component-wise complex addition (sum.real = c1.real + c2.real and sum.imaginary = c1.imaginary + c2.imaginary) with %.2f output formatting.
+
+Learning Outcomes
+Learned how to represent mathematical complex numbers () using structures in C.
+Practiced clean formatting of real and imaginary components in console output.

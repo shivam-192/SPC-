@@ -1,0 +1,17 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash, CSE, Chitkara University, Punjab
+
+LAB No. 21 — PRACTICAL DETAILS
+
+Aim
+LAB with auto, static, register, and extern variables.
+
+Concepts Covered
+C's four storage class specifiers: auto (default stack-allocated local variable), register (hint for CPU register storage), extern (referencing a global variable defined outside main()), and static (preserving local variable state across repeated function calls).
+
+Learning Outcomes
+Understood how storage classes govern a variable's memory location, default initial value, scope, and lifetime.
+Observed practically how a static local variable retains its updated value across multiple invocations of display().

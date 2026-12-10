@@ -1,0 +1,19 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 5 — PRACTICAL DETAILS
+
+Aim
+Declare variables of different types (int, float, char) and constants. Assign values and print them. LAB with naming conventions and scope.
+
+Concepts Covered
+Primitive data types (int, float, char) and read-only constant variables declared via the const type qualifier (PI, MAX_MARKS).
+Standard C identifier naming conventions including camelCase (studentAge) and snake_case (student_marks).
+Variable visibility and lifetime across global scope (globalVar) versus block-level local scope (localVar inside {}).
+
+Learning Outcomes
+Understood how to declare, initialize, and format primitive variables alongside immutable const identifiers.
+Gained clarity on variable scoping rules in C, specifically how local variables remain restricted to their enclosing block while global variables persist throughout the file.

@@ -1,0 +1,21 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 18 — PRACTICAL DETAILS
+
+Aim
+Write programs for:
+(a) printing first 10 Fibonacci numbers,
+(b) sum of even numbers till N,
+(c) use break/continue/goto in a loop.
+
+Concepts Covered
+Custom step-incremented for loop (i += 2) for summing even integers up to N.
+Unconditional control-transfer statements: break to terminate a loop early, continue to skip a specific iteration, and goto with a target label (start:) to create a manual loop.
+
+Learning Outcomes
+Learned how jump statements (break, continue, goto) alter standard sequential loop execution.
+Understood practical use cases for break and continue alongside why structured loops are preferred over goto in modern C programming.

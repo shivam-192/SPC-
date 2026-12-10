@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 27 — PRACTICAL DETAILS
+
+Aim
+Create a program to add two distances in inch & feet using the concept of structures.
+
+Concepts Covered
+Custom structure (struct Distance) encapsulating imperial measurement units (int feet, int inch).
+Field-wise addition followed by unit normalization using integer division (sum.inch / 12) and modulus (sum.inch % 12) when inches reach or exceed 12.
+
+Learning Outcomes
+Learned how to model real-world compound units using C structures and implement base-12 carry-over conversion logic.
+Reinforced structured member access across multiple structure instances (d1, d2, sum).

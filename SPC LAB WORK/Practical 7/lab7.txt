@@ -1,0 +1,19 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 7 — PRACTICAL DETAILS
+
+Aim
+Implement a program to perform arithmetic,relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+Concepts Covered
+Arithmetic operators (+, -, *, /, %), relational comparison operators (>, <, ==, !=), and short-circuit logical operators (&&, ||, !).
+Compound assignment operators (+=, -=) and unary increment/decrement operators (++, --).
+Low-level bitwise operators including bitwise AND (&), OR (|), XOR (^), left shift (<<), and right shift (>>).
+
+Learning Outcomes
+Gained comprehensive hands-on proficiency across all major C operator categories and understood how boolean expressions evaluate to 1 (true) or 0 (false).
+Learned how bitwise operators manipulate individual binary bits of integers for low-level computation.

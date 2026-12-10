@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash, CSE, Chitkara University, Punjab
+
+LAB No. 8 — PRACTICAL DETAILS
+
+Aim
+Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Concepts Covered
+Nested conditional (ternary) operator (condition ? expr1 : expr2) to evaluate multi-branch comparisons in a single expression.
+Explicit type casting ((float), (int), (char)) to convert values between floating-point, integer, and ASCII character representations.
+
+Learning Outcomes
+Learned how to replace simple if-else blocks with concise nested ternary expressions for finding extreme values.
+Understood explicit type conversion mechanics, including decimal truncation (float to int) and ASCII character mapping (char to int and vice versa).

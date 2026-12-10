@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 12 — PRACTICAL DETAILS
+
+Aim
+Create a program to check a number is Armstrong or not using for loop
+
+Concepts Covered
+Iterative digit extraction inside a for loop using the modulus operator (n % 10) to isolate the least significant digit and integer division (n / 10) to strip it.
+Preservation of the original user input (original = n) prior to loop mutation so an equality check (sum == original) can be performed afterward.
+
+Learning Outcomes
+Learned standard digit-manipulation techniques (% 10 and / 10) to decompose multi-digit integers in C.
+Understood the importance of preserving initial input values in a backup variable before running destructive loop operations.

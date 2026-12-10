@@ -1,0 +1,19 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash, CSE, Chitkara University, Punjab
+
+LAB No. 4 — PRACTICAL DETAILS
+
+Aim
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way
+
+Concepts Covered
+Variable declaration using character arrays (char name[50]) for strings and int variables for numeric scores and totals.
+Formatted console input using scanf() alongside format specifiers (%49s with width limit for buffer safety, %d for integers) and the address-of operator (&).
+Arithmetic aggregation (total = m1 + m2 + m3) and aligned console output formatting using printf().
+
+Learning Outcomes
+Mastered interactive input handling in C using scanf() with proper memory addressing and format specifiers.
+Learned how to prevent buffer overflow on string inputs using width-bounded format specifiers and present tabular output cleanly.

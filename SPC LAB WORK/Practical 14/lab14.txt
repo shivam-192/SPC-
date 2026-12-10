@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash, CSE, Chitkara University, Punjab
+
+LAB No. 14 — PRACTICAL DETAILS
+
+Aim
+Implement a program to generate the Fibonacci series.
+
+Concepts Covered
+Count-controlled for loop (i = 1 to n) combined with rolling state variables (a = 0, b = 1, next).
+Sequential state shifting (next = a + b; a = b; b = next;) to generate each subsequent term in the sequence.
+
+Learning Outcomes
+Learned how to translate recurrence relations into memory-efficient iterative loops using rolling state variables.
+Understood sequence generation and boundary handling for the first n terms of the Fibonacci series.

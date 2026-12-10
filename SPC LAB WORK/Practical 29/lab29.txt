@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 29 — PRACTICAL DETAILS
+
+Aim
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Concepts Covered
+Composite data modeling combining an array of structures (struct Employee e[5]) with an array inside a structure (int marks[3]).
+Nested for loops (i for employees, j for subject marks) using indexed member notation (e[i].marks[j]).
+
+Learning Outcomes
+Mastered hierarchical data structuring in C by embedding arrays inside structure definitions while storing multiple structure instances in an outer array.
+Learned how to traverse multi-level indexed structures cleanly using nested loops.

@@ -1,0 +1,21 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 20 — PRACTICAL DETAILS
+
+Aim
+Write user-defined functions for
+calculating factorial,
+(b) checking prime number, and
+(c) swapping two numbers..
+
+Concepts Covered
+Multiple modular functions demonstrating both call-by-value (int factorial(int n), int isPrime(int n)) and call-by-reference (void swap(int *a, int *b)).
+Pointer declaration (*a, *b), dereferencing to swap values directly in caller memory, and passing variable addresses via &a and &b.
+
+Learning Outcomes
+Clearly understood the distinction between call-by-value and call-by-reference in C functions.
+Learned how pointers enable a void function to modify multiple variables belonging to main() directly in memory.

@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 22 — PRACTICAL DETAILS
+
+Aim
+Create a program to store marks of student in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition
+
+Concepts Covered
+One-dimensional arrays (int marks[5]) traversed with for loops to compute cumulative sum, floating-point average (total / 5.0), and minimum/maximum bounds.
+Two-dimensional arrays (int a[2][2], b[2][2], sum[2][2]) manipulated with nested loops for element-wise matrix addition (sum[i][j] = a[i][j] + b[i][j]).
+
+Learning Outcomes
+Learned how to store, index, and aggregate homogeneous datasets in 1D arrays.
+Gained practical experience handling row-column indexing in 2D arrays to perform matrix arithmetic.

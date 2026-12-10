@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 19 — PRACTICAL DETAILS
+
+Aim
+Write program to Display Prime Numbers Between Intervals Using Function.
+
+Concepts Covered
+Modular program design using a custom boolean-style function (int isPrime(int n)) separated from main().
+Divisibility checking via modulus (n % i == 0) with early return optimization (return 0) and iterating across a user-defined interval [start, end].
+
+Learning Outcomes
+Learned how to decompose a problem into reusable user-defined functions that return status flags to the caller.
+Gained experience combining function calls inside range loops to filter prime numbers across arbitrary intervals.

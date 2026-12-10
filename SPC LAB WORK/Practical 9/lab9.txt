@@ -1,0 +1,19 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 9 — PRACTICAL DETAILS
+
+Aim
+Write a program to evaluate each of the following equations.
+(i) V = u + at. (ii) S = ut+1/2at2 (iii) T=2*a+√b+9c (iv) H=√b2+p2
+
+Concepts Covered
+Inclusion of the <math.h> header library and invocation of the sqrt() mathematical function for square-root computation.
+Floating-point variable handling (float) and translating algebraic equations into valid C expressions obeying operator precedence.
+
+Learning Outcomes
+Learned how to integrate standard mathematical library functions from <math.h> into C programs.
+Developed accuracy in converting multi-variable physics and algebraic formulas into properly parenthesized C arithmetic expressions.

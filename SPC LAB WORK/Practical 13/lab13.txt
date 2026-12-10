@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash, CSE, Chitkara University, Punjab
+
+LAB No. 13 — PRACTICAL DETAILS
+
+Aim
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concepts Covered
+Multiple while loops operating on a temporary copy (temp = n) of the input integer.
+Counter incrementation (count++) to determine digit length and positional base-10 reconstruction (reverse = reverse * 10 + digit) to reverse the number.
+
+Learning Outcomes
+Mastered place-value arithmetic in C to reverse integer digits mathematically without converting the number into a string.
+Reinforced the practice of resetting temporary variables between consecutive loop passes.

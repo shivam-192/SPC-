@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 24 — PRACTICAL DETAILS
+
+Aim
+Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays
+
+Concepts Covered
+Multi-dimensional arrays (a[10][10], b[10][10], product[10][10]) with dimension validation (c1 != r2) before computation.
+Triple-nested for loops (i, j, k) with zero-initialization and dot-product accumulation (product[i][j] += a[i][k] * b[k][j]).
+
+Learning Outcomes
+Mastered multi-dimensional array indexing and implemented the mathematical rule of matrix multiplication (r1×c1 multiplied by r2×c2).
+Learned the necessity of validating matrix dimension compatibility and zero-initializing accumulator cells before summation.

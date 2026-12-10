@@ -1,0 +1,18 @@
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Shivam
+Roll No.    : 2610990192
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Mr. Aakash,CSE, Chitkara University, Punjab
+
+LAB No. 10 — PRACTICAL DETAILS
+
+Aim
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Concepts Covered
+Multi-tier range evaluation using an if-else if-else conditional ladder to assign character grades (A through F).
+Discrete multi-way branching using a switch-case statement on the computed grade character, complete with break statements and a default handler.
+
+Learning Outcomes
+Understood the practical distinction between range-based conditional branching (else-if ladder) and exact-match branching (switch-case).
+Learned how break prevents unintended fall-through execution across cases in a switch block.
